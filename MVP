@@ -1,0 +1,44 @@
+Your MVP Checklist (for the Jikan Anime Search app)
+✅ Routing & Pages (requirement)
+
+ Home page loads (/)
+
+ Browse page loads (/anime or /browse)
+
+ Details page loads (/anime/:id)
+
+ Navbar links work and don’t reload the page
+
+✅ API Integration (requirement)
+
+ Search request works (axios to Jikan)
+
+ Results display as cards (title + image at minimum)
+
+ Clicking a card navigates to details
+
+ Details page fetches by id and displays real data
+
+✅ Global State with Context (requirement)
+
+ FavoritesContext created
+
+ Favorite toggle works (add/remove)
+
+ Favorites persists while the app is running (in-memory is fine)
+
+✅ UX Safety (this is what stops “blank screen” bugs)
+
+ Loading state (e.g. “Loading…”)
+
+ Error state (e.g. “Something went wrong”)
+
+ Empty state (e.g. “Search to begin” / “No results”)
+
+ If details can’t find an anime → show “Not found” instead of crashing
+
+✅ Responsive (requirement)
+
+ Card grid wraps nicely on smaller screens
+
+ Navbar doesn’t explode on mobile width

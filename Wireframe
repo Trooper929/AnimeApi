@@ -1,0 +1,63 @@
+🏠 Home Page
+
+Purpose: Entry point / gateway into the app
+
+Elements:
+
+App Title (e.g. “Anime Explorer”)
+
+Short description
+“Search and explore anime using live data from MyAnimeList.”
+
+Button: Browse Anime
+
+No search bar here.
+No API calls here.
+Just navigation.
+
+🔍 Browse Page
+
+Purpose: Core functionality — search & discovery
+
+Elements:
+
+Search bar
+(input + button)
+
+Results grid
+
+Anime cards
+
+Image
+
+Title
+
+Score
+
+Favorite icon
+
+📄 Details Page
+
+Purpose: Deep view of a selected anime
+
+Elements:
+
+Large image
+
+Title
+
+Score
+
+Synopsis
+
+Genres
+
+Favorite button
+
+Back / Browse link
+
+This page uses:
+
+route param (/anime/:id)
+
+fetch-by-id logic

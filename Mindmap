@@ -1,0 +1,20 @@
+src/
+├── components/
+│   ├── Navbar.jsx
+│   ├── AnimeCard.jsx
+│   ├── SearchBar.jsx
+│   └── FavoritesButton.jsx   (optional / can live in Details)
+│
+├── pages/
+│   ├── Home.jsx
+│   ├── Browse.jsx
+│   └── Details.jsx
+│
+├── context/
+│   └── FavoritesContext.jsx
+│
+├── services/
+│   └── jikanApi.js
+│
+├── App.jsx
+└── main.jsx
